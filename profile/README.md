@@ -15,7 +15,7 @@
   <a href="https://huggingface.co/codepawl"><img alt="Hugging Face codepawl" src="https://img.shields.io/badge/Hugging%20Face-codepawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=huggingface"></a>
 </p>
 
-CodePawl is a 3D studio in Vietnam building [Crucible](https://github.com/codepawl/crucible) (an open-source 3D engine for AI agents), free GLB model packs, launch films, interactive 3D web demos and eval scenes for AI and devtool teams.
+CodePawl is a 3D studio in Vietnam building [Crucible](https://github.com/codepawl/crucible) (an open source 3D engine for AI agents), free GLB model packs, launch films, interactive 3D web demos and eval scenes for AI and devtool teams.
 
 New pieces go up first on [X @anxuanng](https://x.com/anxuanng), dev releases on [X @codepawl](https://x.com/codepawl), updates on [Threads](https://www.threads.com/@codepawl) and videos on [YouTube](https://www.youtube.com/@codepawlhq). Free 3D model packs live on [Hugging Face](https://huggingface.co/codepawl), and our open source tools are pinned below. To hire us for a launch film, interactive 3D demo or eval set, see packages at [codepawl.com/#packages](https://codepawl.com/#packages) or write to **[hello@codepawl.com](mailto:hello@codepawl.com)**.
 
