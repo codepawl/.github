@@ -16,13 +16,13 @@
   <a href="https://www.linkedin.com/company/codepawl/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
 </p>
 
-CodePawl is a 3D research company in Vietnam building [crucible](https://github.com/codepawl/crucible) (an open source 3D engine for AI agents), [cook](https://github.com/codepawl/cook) (hardware ray traced path tracer), [spume](https://github.com/codepawl/spume) (GPU liquid solver), [foil](https://github.com/codepawl/foil) (pure-Rust and WebAssembly auto-seam UV packer), and open real-world 3D datasets on [Hugging Face](https://huggingface.co/codepawl). Our focus is building an AI-assisted bridge between physical resources in the real world and clean, computable 3D inside computers.
+CodePawl is a 3D research company in Vietnam building [Crucible Studio](https://studio.codepawl.com/), [crucible](https://github.com/codepawl/crucible) (an open-source 3D engine for AI agents), [cook](https://github.com/codepawl/cook) (hardware ray-traced path tracer), [spume](https://github.com/codepawl/spume) (GPU liquid solver), [foil](https://github.com/codepawl/foil) (pure-Rust and WebAssembly auto-seam UV packer), [anvil](https://codepawl.com/pricing#licensing) (quad retopology R&D), and open real-world 3D datasets on [Hugging Face](https://huggingface.co/codepawl).
 
-Follow founder showcases on [X @anxuanng](https://x.com/anxuanng), dev releases on [X @codepawl](https://x.com/codepawl), updates on [Threads](https://www.threads.com/@codepawl), videos on [YouTube](https://www.youtube.com/@codepawlhq), and updates on [LinkedIn](https://www.linkedin.com/company/codepawl/). Open 3D datasets live on [Hugging Face](https://huggingface.co/codepawl), and our open source tools are pinned below. For research, partnerships, or inquiries, write to **[hello@codepawl.com](mailto:hello@codepawl.com)**.
+Follow founder showcases on [X @anxuanng](https://x.com/anxuanng), dev releases on [X @codepawl](https://x.com/codepawl), updates on [Threads](https://www.threads.com/@codepawl), videos on [YouTube](https://www.youtube.com/@codepawlhq), and updates on [LinkedIn](https://www.linkedin.com/company/codepawl/). For research, SDK licensing, or inquiries, write to **[hello@codepawl.com](mailto:hello@codepawl.com)**.
 
-Made something with [Crucible](https://github.com/codepawl/crucible)? Post it in
+Made something with [crucible](https://github.com/codepawl/crucible)? Post it in
 [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell). We feature picked work on the
-[showcase](https://crucible.codepawl.com/showcase.html), with credit.
+[showcase](https://crucible.codepawl.com/showcase), with credit.
 
 ## Sponsors
 
