@@ -14,14 +14,14 @@
   <a href="https://www.youtube.com/@codepawlhq"><img alt="YouTube @codepawlhq" src="https://img.shields.io/badge/YouTube-%40codepawlhq-4f4e5a?labelColor=2a282d&logoColor=white&logo=youtube"></a>
 </p>
 
-CodePawl builds 3D and 2D video technology in Vietnam. We maintain [Crucible](https://github.com/codepawl/crucible), an MIT realtime WebGL2 engine and `.cru` format for AI agents over MCP. [Crucible Studio](https://studio.codepawl.com) brings that engine to the browser with an AI video director. We also build geometry kernels like [Foil](https://github.com/codepawl/foil) for Rust UV packing and [Anvil](https://github.com/codepawl/anvil) for pure quad retopology.
+CodePawl builds [Crucible](https://github.com/codepawl/crucible) (open 3D and 2D video engine for AI agents) and [Crucible Studio](https://studio.codepawl.com) on the web.
 
-Follow dev updates on [X @codepawl](https://x.com/codepawl), [Threads @codepawl](https://www.threads.com/@codepawl), and [YouTube @codepawlhq](https://www.youtube.com/@codepawlhq). Founder showcases live on [X @anxuanng](https://x.com/anxuanng). Reach us at **[hello@codepawl.com](mailto:hello@codepawl.com)**.
+Updates on [X @codepawl](https://x.com/codepawl) and [Threads](https://www.threads.com/@codepawl). Showcases on [X @anxuanng](https://x.com/anxuanng). Email [hello@codepawl.com](mailto:hello@codepawl.com).
 
-Made something with [Crucible](https://github.com/codepawl/crucible)? Post it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell). We feature picked work on the [showcase](https://crucible.codepawl.com/showcase.html), with credit.
+Built something with [Crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase.html).
 
 ## Sponsors
 
-Everything open source we ship stays free. [Sponsors](https://github.com/sponsors/codepawl) fund GPU hardware and engineering time behind the engine. Backers from $15 a month get listed here, and companies from $100 a month get their logo.
+Everything open source stays free. [Sponsors](https://github.com/sponsors/codepawl) fund GPU hardware and engineering time. Backers from $15 a month get listed here, and companies from $100 a month get their logo.
 
 [![Sponsor CodePawl](https://img.shields.io/badge/Sponsor-CodePawl-4f4e5a?logo=githubsponsors&logoColor=white&labelColor=2a282d)](https://github.com/sponsors/codepawl)
