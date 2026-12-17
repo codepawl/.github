@@ -12,13 +12,14 @@
   <a href="https://x.com/codepawl"><img alt="X @codepawl" src="https://img.shields.io/badge/X-%40codepawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=x"></a>
   <a href="https://www.threads.com/@codepawl"><img alt="Threads @codepawl" src="https://img.shields.io/badge/Threads-%40codepawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=threads"></a>
   <a href="https://www.youtube.com/@codepawlhq"><img alt="YouTube @codepawlhq" src="https://img.shields.io/badge/YouTube-%40codepawlhq-4f4e5a?labelColor=2a282d&logoColor=white&logo=youtube"></a>
+  <a href="https://www.linkedin.com/company/codepawl/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
 </p>
 
-CodePawl builds [Crucible](https://github.com/codepawl/crucible) (open 3D and 2D video engine for AI agents) and [Crucible Studio](https://studio.codepawl.com) on the web.
+CodePawl builds [crucible](https://github.com/codepawl/crucible) (open 3D and 2D video engine for AI agents) and [Crucible Studio](https://studio.codepawl.com) on the web.
 
-Updates on [X @codepawl](https://x.com/codepawl) and [Threads](https://www.threads.com/@codepawl). Showcases on [X @anxuanng](https://x.com/anxuanng). Email [hello@codepawl.com](mailto:hello@codepawl.com).
+Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/company/codepawl/). Showcases on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [hello@codepawl.com](mailto:hello@codepawl.com).
 
-Built something with [Crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase.html).
+Built something with [crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase).
 
 ## Sponsors
 
