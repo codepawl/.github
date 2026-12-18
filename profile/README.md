@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/company/codepawl/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
 </p>
 
-CodePawl builds [crucible](https://github.com/codepawl/crucible) (open 3D and 2D video engine for AI agents) and [Crucible Studio](https://studio.codepawl.com) on the web.
+CodePawl builds [crucible](https://github.com/codepawl/crucible), an open optimized 3D engine you run in your own pages, and [Crucible Studio](https://studio.codepawl.com), where you build and direct 3D scenes with AI.
 
 Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/company/codepawl/). Showcases on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [hello@codepawl.com](mailto:hello@codepawl.com).
 
