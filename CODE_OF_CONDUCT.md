@@ -51,7 +51,7 @@ officially representing the community in public spaces.
 ## Enforcement
 
 Report abusive, harassing or otherwise unacceptable behavior to
-hello@codepawl.com. Reports will be reviewed promptly and fairly. Community
+an@codepawl.com. Reports will be reviewed promptly and fairly. Community
 leaders must respect the privacy and security of the reporter.
 
 ## Enforcement guidelines

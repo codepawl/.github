@@ -12,12 +12,12 @@
   <a href="https://x.com/codepawl"><img alt="X @codepawl" src="https://img.shields.io/badge/X-%40codepawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=x"></a>
   <a href="https://www.threads.com/@codepawl"><img alt="Threads @codepawl" src="https://img.shields.io/badge/Threads-%40codepawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=threads"></a>
   <a href="https://www.youtube.com/@codepawlhq"><img alt="YouTube @codepawlhq" src="https://img.shields.io/badge/YouTube-%40codepawlhq-4f4e5a?labelColor=2a282d&logoColor=white&logo=youtube"></a>
-  <a href="https://www.linkedin.com/in/anxuanng/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
+  <a href="https://www.linkedin.com/company/codepawl/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
 </p>
 
-CodePawl is the open-source 3D graphics and AI systems engineering lab of [Nguyễn Xuân An](https://an.codepawl.com/). It hosts [crucible](https://github.com/codepawl/crucible) (open WebGL2 and WebGPU 3D engine with MCP server), [foil](https://github.com/codepawl/foil) (Rust and WASM UV packing), [anvil](https://github.com/codepawl/anvil) (quad retopology), and the [One Brick](https://codepawl.com/benchmarks/one-brick) multimodal physics benchmark.
+CodePawl is a small AI engineering lab in Vietnam, grown by [Nguyen Xuan An](https://an.codepawl.com/). Everything we build stays public for humankind.
 
-Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/in/anxuanng/). Showcases on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [an@codepawl.com](mailto:an@codepawl.com).
+Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/company/codepawl/). Notes and showcases on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [an@codepawl.com](mailto:an@codepawl.com).
 
 Built something with [crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase).
 
