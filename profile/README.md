@@ -21,8 +21,19 @@ Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.
 
 Built something with [crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase).
 
+<!-- CODEPAWL-SPONSORS:START -->
 ## Sponsors
 
-Everything open source stays free. [Sponsors](https://github.com/sponsors/codepawl) fund GPU hardware and engineering time. Backers from $15 a month get listed here, and companies from $100 a month get their logo.
+CodePawl open-source tools and datasets stay free under permissive licenses. Sponsors fund GPU compute, hardware testing, and engineering time across GitHub, Hugging Face, and web.
 
-[![Sponsor CodePawl](https://img.shields.io/badge/Sponsor-CodePawl-4f4e5a?logo=githubsponsors&logoColor=white&labelColor=2a282d)](https://github.com/sponsors/codepawl)
+<p align="center">
+  <a href="https://codepawl.com/sponsorship-deck.pdf">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codepawl/.github/main/sponsors/ecosystem-sponsors-dark.svg">
+      <img alt="CodePawl Ecosystem Sponsors" src="https://raw.githubusercontent.com/codepawl/.github/main/sponsors/ecosystem-sponsors.svg" width="840">
+    </picture>
+  </a>
+</p>
+
+Company sponsorships start at $100/month across all active CodePawl repos and 30 Hugging Face datasets. [View the sponsorship deck (PDF)](https://codepawl.com/sponsorship-deck.pdf) or [sponsor on GitHub](https://github.com/sponsors/codepawl).
+<!-- CODEPAWL-SPONSORS:END -->
