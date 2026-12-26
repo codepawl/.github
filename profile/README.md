@@ -15,11 +15,24 @@
   <a href="https://www.linkedin.com/company/codepawl/"><img alt="LinkedIn CodePawl" src="https://img.shields.io/badge/LinkedIn-CodePawl-4f4e5a?labelColor=2a282d&logoColor=white&logo=linkedin"></a>
 </p>
 
-CodePawl is a small AI engineering lab in Vietnam, grown by [Nguyen Xuan An](https://an.codepawl.com/). Everything we build stays public for humankind.
+CodePawl is a small AI engineering lab in Vietnam, run by [Nguyen Xuan An](https://an.codepawl.com/). Everything we build stays public.
 
-Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/company/codepawl/). Notes and showcases on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [an@codepawl.com](mailto:an@codepawl.com).
+## Active development
 
-Built something with [crucible](https://github.com/codepawl/crucible)? Share it in [Show and tell](https://github.com/codepawl/crucible/discussions/new?category=show-and-tell) to get featured on the [showcase](https://crucible.codepawl.com/showcase).
+- **[batten](https://github.com/codepawl/batten)**: Local-first AI agent harness connecting multiple runtimes under one protocol, SQLite session DAG, and Rust guard server.
+- **[marrow](https://github.com/codepawl/marrow)**: PyTorch-compatible ML training and inference framework in Blood with CUDA and Metal 4 backends.
+- **[swage](https://github.com/codepawl/swage)**: Zero-Python Rust and CUDA CLI for 4-bit QLoRA training, GRPO RL, and LLM serving on consumer NVIDIA GPUs.
+- **[loupe](https://github.com/codepawl/loupe)**: Zero-selector UI and layout probe for rendered web apps and AI agents, with Proof Packs and an MCP server.
+
+## Maintained and earlier
+
+- **[crucible](https://github.com/codepawl/crucible)** ([site](https://crucible.codepawl.com)): Open WebGL2 and WebGPU 3D engine with an MCP server, maintained weekly.
+- **[One Brick](https://codepawl.com/benchmarks/one-brick)**: Paired 3D physics benchmark comparing 18 frontier vision models and IBM Bob on 30 towers.
+- **[creator-generalist](https://github.com/codepawl/creator-generalist)**: 2D, 3D, and game agent skills for Claude Code, Codex, Cursor, Gemini CLI, and OpenCode.
+- **[foil](https://github.com/codepawl/foil)**: Automatic UV unwrapping and bitset atlas packing in Rust and WebAssembly.
+- **[anvil](https://github.com/codepawl/anvil)**: Pure-quad retopology engine for dense 3D triangle meshes (paused).
+
+Updates on [X @codepawl](https://x.com/codepawl), [Threads](https://www.threads.com/@codepawl), and [LinkedIn](https://www.linkedin.com/company/codepawl/). Notes and demos on [X @anxuanng](https://x.com/anxuanng) and [YouTube](https://www.youtube.com/@codepawlhq). Email [an@codepawl.com](mailto:an@codepawl.com).
 
 <!-- CODEPAWL-SPONSORS:START -->
 ## Sponsors
